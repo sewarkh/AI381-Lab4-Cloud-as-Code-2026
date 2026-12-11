@@ -1,0 +1,8 @@
+owner         = "YOUR_GITHUB_USERNAME"
+prefix        = "ai381-lab4"
+image         = "ai381-lab4-api"
+image_tag     = "local"
+host_port     = 8000
+container_port = 8000
+memory_mb     = 512
+docker_host   = "npipe:////./pipe/docker_engine"
